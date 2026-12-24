@@ -17,7 +17,7 @@ keywords: Weiqing Chen, AI for Science, biomedical AI, multimodal learning, cont
 lang: en
 icon: # favicon: an emoji, or an image filename under /assets/img/. Blank = none.
 
-url: https://osakemon.github.io # the base hostname & protocol for your site
+url: https://weiqingchen.com # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /subpath/ -- empty for a user site
 last_updated: true # display "last updated" in the footer
 impressum_path: # path to an impressum page, shown in the footer if set
@@ -46,7 +46,7 @@ max_width: 800px
 
 serve_og_meta: true # include Open Graph meta tags in the HTML head
 serve_schema_org: true # include Schema.org in the HTML head
-og_image: https://osakemon.github.io/assets/img/prof_pic.jpg # site-wide default Open Graph preview image (absolute URL)
+og_image: https://weiqingchen.com/assets/img/prof_pic.jpg # site-wide default Open Graph preview image (absolute URL)
 
 # -----------------------------------------------------------------------------
 # Social integration

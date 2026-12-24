@@ -1,6 +1,6 @@
 # osakemon.github.io
 
-Personal academic website of Weiqing Chen — <https://osakemon.github.io>
+Personal academic website of Weiqing Chen — <https://weiqingchen.com>
 
 Built with [Jekyll](https://jekyllrb.com/) on a trimmed-down version of the
 [al-folio](https://github.com/alshedivat/al-folio) theme, deployed to GitHub
