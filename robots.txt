@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://osakemon.github.io/sitemap.xml
+Sitemap: https://weiqingchen.com/sitemap.xml
